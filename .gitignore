@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+*.tar
+*.zip
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+*.log
