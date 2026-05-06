@@ -1,0 +1,5 @@
+__pycach__/
+*.pyc
+*.pyo
+.git
+.env
